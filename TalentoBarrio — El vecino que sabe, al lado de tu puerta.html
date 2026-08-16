@@ -297,44 +297,49 @@ footer{text-align:center;padding:30px 20px;color:#8a7e6d;font-size:.8rem;font-fa
   </div>
 </header>
 
-<!-- ============ INICIO ============ -->
 <section class="view active" id="view-inicio">
   <div class="hero">
     <div class="hero-inner">
       <p class="eyebrow" style="color:var(--mustard)">Directorio vecinal de servicios</p>
       <h1>El vecino que <span>sabe</span>, al lado de tu puerta</h1>
-      <p class="lede">Conecta con técnicos y profesionales de tu propio barrio: gasfitería, electricidad, tutorías, repostería y cuidado de personas. Confianza real, entre vecinos.</p>
+      <p class="lede">Conecta con técnicos y profesionales de tu propio barrio: gasfitería, electricidad, tutorías, repostería, limpieza y cuidado de personas. Confianza real, entre vecinos.</p>
       <form class="search-bar" onsubmit="return doSearch(event)">
-        <input id="heroSearch" type="text" placeholder="Busca un oficio, ej. gasfitería, tutorías…" aria-label="Buscar servicio">
+        <input id="heroSearch" type="text" placeholder="Busca un oficio, ej. gasfitería, limpieza…" aria-label="Buscar servicio">
         <button type="submit">Buscar</button>
       </form>
     </div>
+
     <div class="doors-strip" id="doorsStrip" role="list" aria-label="Categorías de servicio">
-    <button class="door-card" style="--tilt:-3deg" onclick="filterByCategoria(&#39;Gasfitería&#39;)" role="listitem">
-      <span class="knob"></span>
-      <svg class="door-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"></path></svg>
-      <span class="door-label">Gasfitería</span>
-    </button>
-    <button class="door-card" style="--tilt:2deg" onclick="filterByCategoria(&#39;Electricidad&#39;)" role="listitem">
-      <span class="knob"></span>
-      <svg class="door-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"></path></svg>
-      <span class="door-label">Electricidad</span>
-    </button>
-    <button class="door-card" style="--tilt:-2deg" onclick="filterByCategoria(&#39;Tutorías&#39;)" role="listitem">
-      <span class="knob"></span>
-      <svg class="door-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"></path><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"></path></svg>
-      <span class="door-label">Tutorías</span>
-    </button>
-    <button class="door-card" style="--tilt:3deg" onclick="filterByCategoria(&#39;Repostería&#39;)" role="listitem">
-      <span class="knob"></span>
-      <svg class="door-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a8 8 0 10-16 0v8"></path><path d="M4 21h16"></path><path d="M12 3v3"></path><path d="M9 4l1 2"></path><path d="M15 4l-1 2"></path></svg>
-      <span class="door-label">Repostería</span>
-    </button>
-    <button class="door-card" style="--tilt:-1deg" onclick="filterByCategoria(&#39;Cuidado de personas&#39;)" role="listitem">
-      <span class="knob"></span>
-      <svg class="door-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5 5 0 00-7.1 0L12 6.3l-1.7-1.7a5 5 0 10-7.1 7.1L12 20.3l8.8-8.6a5 5 0 000-7.1z"></path></svg>
-      <span class="door-label">Cuidado de personas</span>
-    </button></div>
+      <button class="door-card" style="--tilt:-3deg" onclick="filterByCategoria('Gasfitería')" role="listitem">
+        <span class="knob"></span>
+        <svg class="door-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"></path></svg>
+        <span class="door-label">Gasfitería</span>
+      </button>
+
+      <button class="door-card" style="--tilt:2deg" onclick="filterByCategoria('Electricidad')" role="listitem">
+        <span class="knob"></span>
+        <svg class="door-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"></path></svg>
+        <span class="door-label">Electricidad</span>
+      </button>
+
+      <button class="door-card" style="--tilt:-2deg" onclick="filterByCategoria('Tutorías')" role="listitem">
+        <span class="knob"></span>
+        <svg class="door-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"></path><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"></path></svg>
+        <span class="door-label">Tutorías</span>
+      </button>
+
+      <button class="door-card" style="--tilt:3deg" onclick="filterByCategoria('Repostería')" role="listitem">
+        <span class="knob"></span>
+        <svg class="door-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a8 8 0 10-16 0v8"></path><path d="M4 21h16"></path><path d="M12 3v3"></path><path d="M9 4l1 2"></path><path d="M15 4l-1 2"></path></svg>
+        <span class="door-label">Repostería</span>
+      </button>
+
+      <button class="door-card" style="--tilt:-1deg" onclick="filterByCategoria('Cuidado de personas')" role="listitem">
+        <span class="knob"></span>
+        <svg class="door-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5 5 0 00-7.1 0L12 6.3l-1.7-1.7a5 5 0 10-7.1 7.1L12 20.3l8.8-8.6a5 5 0 000-7.1z"></path></svg>
+        <span class="door-label">Cuidado de personas</span>
+      </button>
+    </div>
   </div>
 
   <div class="wrap section">
@@ -369,45 +374,10 @@ footer{text-align:center;padding:30px 20px;color:#8a7e6d;font-size:.8rem;font-fa
         <p class="eyebrow">Mejor calificados</p>
         <h2>Vecinos de confianza esta semana</h2>
       </div>
-      <button class="btn btn-ghost" onclick="showView(&#39;explorar&#39;)">Ver todo el directorio</button>
+      <button class="btn btn-ghost" onclick="showView('explorar')">Ver todo el directorio</button>
     </div>
-    <div class="provider-grid" id="featuredGrid">
-  <div class="sign-card" style="--tilt:-2deg">
-    <span class="hook"></span>
-    <div class="sign-card-body">
-      <span class="cat-tag">Electricidad</span>
-      <h3>Luis Cárdenas</h3>
-      <div class="sector">Mz. D · Todos los días 8am–8pm</div>
-      <div class="stars">★★★★★ <span class="count">5.0 (1)</span><span class="verified">✓ Vecino verificado</span></div>
-      <p class="desc">Electricista certificado. Instalaciones, cortocircuitos y tableros.</p>
-      <div class="price">S/ 45 aprox.</div>
-      <button class="btn btn-primary btn-block" onclick="openProvider(2)">Ver perfil y solicitar</button>
-    </div>
-  </div>
-  <div class="sign-card" style="--tilt:1.5deg">
-    <span class="hook"></span>
-    <div class="sign-card-body">
-      <span class="cat-tag">Tutorías</span>
-      <h3>Carmen Ybáñez</h3>
-      <div class="sector">Mz. A · Lun–Vie 3pm–8pm</div>
-      <div class="stars">★★★★★ <span class="count">5.0 (2)</span></div>
-      <p class="desc">Profesora de primaria, clases de matemática y comunicación para niños del barrio.</p>
-      <div class="price">S/ 25 aprox.</div>
-      <button class="btn btn-primary btn-block" onclick="openProvider(3)">Ver perfil y solicitar</button>
-    </div>
-  </div>
-  <div class="sign-card" style="--tilt:-1deg">
-    <span class="hook"></span>
-    <div class="sign-card-body">
-      <span class="cat-tag">Repostería</span>
-      <h3>Doña Flor</h3>
-      <div class="sector">Mz. C · Bajo pedido</div>
-      <div class="stars">★★★★★ <span class="count">5.0 (1)</span><span class="verified">✓ Vecino verificado</span></div>
-      <p class="desc">Tortas y postres para cumpleaños y eventos del barrio. Pedidos con 2 días de anticipación.</p>
-      <div class="price">S/ 60 aprox.</div>
-      <button class="btn btn-primary btn-block" onclick="openProvider(4)">Ver perfil y solicitar</button>
-    </div>
-  </div></div>
+    <!-- Contenedor dinámico corregido -->
+    <div class="provider-grid" id="featuredGrid"></div>
   </div>
 </section>
 
@@ -417,7 +387,15 @@ footer{text-align:center;padding:30px 20px;color:#8a7e6d;font-size:.8rem;font-fa
     <p class="eyebrow">Directorio</p>
     <h2 style="margin-bottom:18px;">Explora por categoría</h2>
     <div class="filters">
-      <select id="filterCategoria" onchange="renderExplorar()"><option value="">Todas las categorías</option><option value="Gasfitería">Gasfitería</option><option value="Electricidad">Electricidad</option><option value="Tutorías">Tutorías</option><option value="Repostería">Repostería</option><option value="Cuidado de personas">Cuidado de personas</option></select>
+      <select id="filterCategoria" onchange="renderExplorar()">
+        <option value="">Todas las categorías</option>
+        <option value="Gasfitería">Gasfitería</option>
+        <option value="Electricidad">Electricidad</option>
+        <option value="Tutorías">Tutorías</option>
+        <option value="Repostería">Repostería</option>
+        <option value="Limpieza">Limpieza</option>
+        <option value="Cuidado de personas">Cuidado de personas</option>
+      </select>
       <select id="filterCalificacion" onchange="renderExplorar()">
         <option value="0">Cualquier calificación</option>
         <option value="4">4 estrellas o más</option>
@@ -442,9 +420,9 @@ footer{text-align:center;padding:30px 20px;color:#8a7e6d;font-size:.8rem;font-fa
         <button id="tabRegistro" onclick="setAuthTab(&#39;registro&#39;)">Registrarme</button>
       </div>
 
-      <form id="formLogin" onsubmit="return handleLogin(event)">
-        <div class="field"><label>Correo</label><input type="email" required="" placeholder="tu@correo.com"></div>
-        <div class="field"><label>Contraseña</label><input type="password" required="" placeholder="••••••••"></div>
+      <form id="formLogin" onsubmit="return realizarLogin(event)">
+        <div class="field"><label>Correo</label><input id="login-email" type="email" required placeholder="tu@correo.com"></div>
+        <div class="field"><label>Contraseña</label><input id="login-password" type="password" required placeholder="••••••••"></div>
         <button class="btn btn-primary btn-block" type="submit">Ingresar</button>
       </form>
 
@@ -499,7 +477,7 @@ footer{text-align:center;padding:30px 20px;color:#8a7e6d;font-size:.8rem;font-fa
 
 <section class="wrap section">
   <h2 style="margin-bottom: 12px;">Zona de Cobertura</h2>
-  <p style="margin-bottom: 18px; color: var(--muted);">
+  <p style="margin-bottom: 18px; color: var(--ink);">
     Actualmente brindamos servicios exclusivamente dentro del distrito de <strong>Jesús María, Lima</strong>.
   </p>
   
@@ -535,37 +513,17 @@ const NAV_ICONS = {
 };
 
 /* ============ DATA MODEL ============ */
-let prestadores = [
-  {id:1, nombre:"Rosa Injante", categoria:"Gasfitería", sector:"Mz. B", tarifa:35, horario:"Lun–Sáb 7am–7pm", verificado:true,
-   desc:"20 años arreglando fugas y redes de agua en el barrio. Atiendo emergencias el mismo día.",
-   resenas:[{autor:"Milagros T.",estrellas:5,comentario:"Llegó en 20 minutos y solucionó la fuga al toque."},{autor:"Jorge P.",estrellas:4,comentario:"Buen precio, un poco tarde pero cumplió."}]},
-  {id:2, nombre:"Luis Cárdenas", categoria:"Electricidad", sector:"Mz. D", tarifa:45, horario:"Todos los días 8am–8pm", verificado:true,
-   desc:"Electricista certificado. Instalaciones, cortocircuitos y tableros.",
-   resenas:[{autor:"Ana R.",estrellas:5,comentario:"Muy profesional, explicó todo el problema."}]},
-  {id:3, nombre:"Carmen Ybáñez", categoria:"Tutorías", sector:"Mz. A", tarifa:25, horario:"Lun–Vie 3pm–8pm", verificado:false,
-   desc:"Profesora de primaria, clases de matemática y comunicación para niños del barrio.",
-   resenas:[{autor:"Patty S.",estrellas:5,comentario:"Mi hijo subió sus notas en un mes."},{autor:"Renzo V.",estrellas:5,comentario:"Muy paciente y puntual."}]},
-  {id:4, nombre:"Doña Flor", categoria:"Repostería", sector:"Mz. C", tarifa:60, horario:"Bajo pedido", verificado:true,
-   desc:"Tortas y postres para cumpleaños y eventos del barrio. Pedidos con 2 días de anticipación.",
-   resenas:[{autor:"Katty M.",estrellas:5,comentario:"La torta quedó hermosa y deliciosa."}]},
-  {id:5, nombre:"Betty Salazar", categoria:"Cuidado de personas", sector:"Mz. E", tarifa:50, horario:"Lun–Dom 24h", verificado:true,
-   desc:"Cuidado de adultos mayores con experiencia en enfermería técnica.",
-   resenas:[{autor:"Familia Quispe",estrellas:5,comentario:"Muy responsable y cariñosa con mi mamá."}]},
-  {id:6, nombre:"Jhonny Rimac", categoria:"Gasfitería", sector:"Mz. F", tarifa:30, horario:"Lun–Sáb 9am–6pm", verificado:false,
-   desc:"Instalación de tanques, caños y reparación de baños.",
-   resenas:[{autor:"Elena B.",estrellas:4,comentario:"Buen trabajo, precio justo."}]}
-];
-let solicitudes = [
-  {id:1, prestadorId:1, prestador:"Rosa Injante", cliente:"Tú", descripcion:"Fuga de agua debajo del lavadero", fecha:"18 jul, 4:00pm", emergencia:true, estado:"pendiente"},
-  {id:2, prestadorId:3, prestador:"Carmen Ybáñez", cliente:"Tú", descripcion:"Clases de refuerzo de matemática para mi hija", fecha:"20 jul, 3:30pm", emergencia:false, estado:"aceptada"},
-  {id:3, prestadorId:2, prestador:"Luis Cárdenas", cliente:"Tú", descripcion:"Revisión de tablero eléctrico", fecha:"10 jul, 11:00am", emergencia:false, estado:"completada"}
-];
-let nextSolicitudId = 4;
+let prestadores = [ ];
+
+let solicitudes = [ ];
+
+let nextSolicitudId = 1;
 let currentPedidoTab = "todos";
 let currentRegRole = "cliente";
 let pendingRatingProviderId = null;
+let pendingRatingSolicitudId = null;
 
-const CATEGORIAS = [...new Set(prestadores.map(p=>p.categoria))];
+let CATEGORIAS = [];
 let activeCategoria = "";
 
 /* ============ NAV BUILD ============ */
@@ -581,25 +539,66 @@ function buildNav(){
   document.getElementById('bottomnav').innerHTML = NAV_ITEMS.map(it=>
     `<button data-view="${it.id}" onclick="showView('${it.id}')">${NAV_ICONS[it.id]}<span>${it.label}</span></button>`).join('');
 }
+
+
 function showView(id){
-  document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
-  document.getElementById('view-'+id).classList.add('active');
-  document.querySelectorAll('[data-view]').forEach(b=>b.classList.toggle('active', b.dataset.view===id));
-  window.scrollTo({top:0, behavior:'instant' in window ? 'instant':'auto'});
-  if(id==='explorar') renderExplorar();
-  if(id==='pedidos') renderPedidos();
+  document.querySelectorAll('.view').forEach(v => {
+    v.classList.remove('active');
+  });
+
+  document.getElementById('view-' + id).classList.add('active');
+
+  document.querySelectorAll('[data-view]').forEach(b => {
+    b.classList.toggle('active', b.dataset.view === id);
+  });
+
+  window.scrollTo({
+    top: 0,
+    behavior: 'instant' in window ? 'instant' : 'auto'
+  });
+
+  if (id === 'explorar') {
+    if (prestadores.length > 0) {
+      renderExplorar();
+    } else {
+      document.getElementById('explorarGrid').innerHTML = `
+        <p style="text-align:center; padding:20px;">
+          Cargando vecinos...
+        </p>
+      `;
+    }
+  }
+
+  if (id === 'pedidos') {
+    renderPedidos();
+  }
 }
 
 /* ============ DOORS STRIP ============ */
-function renderDoors(){
-  const tilts = [-3,2,-2,3,-1,2];
-  document.getElementById('doorsStrip').innerHTML = CATEGORIAS.map((cat,i)=>`
-    <button class="door-card${activeCategoria===cat?' active':''}" style="--tilt:${tilts[i%tilts.length]}deg" onclick="filterByCategoria('${cat}')" role="listitem">
-      <span class="knob"></span>
-      ${ICONS[cat]||''}
-      <span class="door-label">${cat}</span>
-    </button>`).join('');
+function renderDoors() {
+  const tilts = [-3, 2, -2, 3, -1, 2];
+
+  document.getElementById('doorsStrip').innerHTML =
+    CATEGORIAS.map((cat, i) => {
+
+      const nombre = cat.nombre;
+
+      return `
+        <button
+          class="door-card${activeCategoria === nombre ? ' active' : ''}"
+          style="--tilt:${tilts[i % tilts.length]}deg"
+          onclick="filterByCategoria('${nombre}')"
+          role="listitem"
+        >
+          <span class="knob"></span>
+          ${ICONS[nombre] || ''}
+          <span class="door-label">${nombre}</span>
+        </button>
+      `;
+
+    }).join('');
 }
+
 function filterByCategoria(cat){
   activeCategoria = (activeCategoria===cat) ? "" : cat;
   renderDoors();
@@ -620,10 +619,10 @@ function doSearch(e){
 }
 
 /* ============ RATING HELPERS ============ */
-function avgRating(p){
-  if(!p.resenas.length) return 0;
-  return p.resenas.reduce((s,r)=>s+r.estrellas,0)/p.resenas.length;
+function avgRating(p) {
+  return Number(p.rating || 0);
 }
+
 function starString(n){
   const full = Math.round(n);
   return '★'.repeat(full) + '☆'.repeat(5-full);
@@ -639,7 +638,7 @@ function providerCard(p, tilt){
       <span class="cat-tag">${p.categoria}</span>
       <h3>${p.nombre}</h3>
       <div class="sector">${p.sector} · ${p.horario}</div>
-      <div class="stars">${starString(avg)} <span class="count">${avg.toFixed(1)} (${p.resenas.length})</span>${p.verificado?'<span class="verified">✓ Vecino verificado</span>':''}</div>
+      <div class="stars">${starString(avg)} <span class="count">${avg.toFixed(1)} (${p.total_resenas || 0})</span>${p.verificado?'<span class="verified">✓ Vecino verificado</span>':''}</div>
       <p class="desc">${p.desc}</p>
       <div class="price">S/ ${p.tarifa} aprox.</div>
       <button class="btn btn-primary btn-block" onclick="openProvider(${p.id})">Ver perfil y solicitar</button>
@@ -650,10 +649,17 @@ function renderFeatured(){
   const top = [...prestadores].sort((a,b)=>avgRating(b)-avgRating(a)).slice(0,3);
   document.getElementById('featuredGrid').innerHTML = top.map((p,i)=>providerCard(p, [-2,1.5,-1][i])).join('');
 }
-function populateFiltroCategoria(){
+
+function populateFiltroCategoria() {
   const sel = document.getElementById('filterCategoria');
-  sel.innerHTML = '<option value="">Todas las categorías</option>' + CATEGORIAS.map(c=>`<option value="${c}">${c}</option>`).join('');
+
+  sel.innerHTML =
+    '<option value="">Todas las categorías</option>' +
+    CATEGORIAS.map(c => `
+      <option value="${c.nombre}">${c.nombre}</option>
+    `).join('');
 }
+
 function renderExplorar(searchTerm){
   const cat = document.getElementById('filterCategoria').value;
   const minRating = parseFloat(document.getElementById('filterCalificacion').value);
@@ -699,7 +705,7 @@ function openProvider(id){
 
       <form onsubmit="return crearSolicitud(event, ${p.id})">
         <div class="field"><label>Describe el problema</label><textarea rows="2" required placeholder="Ej. fuga en la cocina"></textarea></div>
-        <div class="field"><label>Fecha / hora sugerida</label><input required placeholder="Ej. Hoy 6:00pm"></div>
+        <div class="field"><label>Fecha / hora sugerida</label><input id="fechaSugerida" required placeholder="Ej. Hoy 6:00pm"></div>
         <div class="field"><label><input type="checkbox" id="emerg-${p.id}" style="width:auto;display:inline-block;margin-right:6px;">Es una emergencia</label></div>
         <button class="btn btn-primary btn-block" type="submit">Enviar solicitud</button>
       </form>
@@ -710,20 +716,175 @@ function openProvider(id){
     </div>`;
   document.getElementById('overlay').classList.add('open');
 }
+
 function closeModal(){ document.getElementById('overlay').classList.remove('open'); }
 
-function crearSolicitud(e, prestadorId){
+async function crearSolicitud(e, prestadorId){
   e.preventDefault();
-  const p = prestadores.find(x=>x.id===prestadorId);
   const form = e.target;
   const descripcion = form.querySelector('textarea').value;
-  const fecha = form.querySelector('input[type=text]') ? form.querySelectorAll('input')[0].value : '';
+  const fecha = document.getElementById('fechaSugerida')?.value || '';
   const emergencia = document.getElementById('emerg-'+prestadorId).checked;
-  solicitudes.unshift({id:nextSolicitudId++, prestadorId, prestador:p.nombre, cliente:"Tú", descripcion, fecha, emergencia, estado:"pendiente"});
-  closeModal();
-  showToast("Solicitud enviada a "+p.nombre);
-  showView('pedidos');
+
+  // Extraer el id del objeto guardado
+  const usuarioGuardado = localStorage.getItem('usuarioSesion');
+  if (!usuarioGuardado) {
+    showToast("Debes iniciar sesión para realizar una solicitud");
+    showView('cuenta');
+    return false;
+  }
+  
+  const usuario = JSON.parse(usuarioGuardado);
+  const clienteId = usuario.id;
+
+  try {
+    const response = await fetch('http://127.0.0.1:5000/api/solicitudes', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        cliente_id: clienteId, // Se envía el número entero de ID
+        prestador_id: prestadorId,
+        descripcion: descripcion,
+        fecha_sugerida: fecha,
+        es_emergencia: emergencia
+      })
+    });
+
+    if (response.ok) {
+      closeModal();
+      showToast("Solicitud registrada correctamente");
+      showView('pedidos');
+    } else {
+      const errData = await response.json();
+      showToast(errData.error || "Error al procesar la solicitud");
+    }
+  } catch (err) {
+    console.error("Error de conexión:", err);
+    showToast("No se pudo conectar con el servidor");
+  }
   return false;
+}
+
+const API_URL = 'http://127.0.0.1:5000/api';
+
+async function cargarCategorias() {
+  try {
+    const response = await fetch(`${API_URL}/categorias`);
+
+    if (!response.ok) {
+      throw new Error("No se pudieron cargar las categorías");
+    }
+
+    const datos = await response.json();
+
+    // Guardamos ID + nombre de cada categoría
+    CATEGORIAS = datos;
+
+    // Mantener las funciones actuales del frontend
+    renderDoors();
+    populateFiltroCategoria();
+
+  } catch (error) {
+    console.error("Error al cargar categorías:", error);
+  }
+}
+
+async function realizarLogin(e) {
+  e.preventDefault();
+  
+  const emailInput = document.getElementById('login-email').value;
+  const passwordInput = document.getElementById('login-password').value;
+
+  try {
+    const response = await fetch(`${API_URL}/login`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({
+        email: emailInput,
+        password: passwordInput
+      })
+    });
+
+    const data = await response.json();
+
+    if (response.ok) {
+      // Guardar datos del usuario en localStorage
+      localStorage.setItem('usuarioSesion', JSON.stringify(data.usuario));
+      
+      showToast(`¡Bienvenido/a, ${data.usuario.nombre}!`);
+      closeModal();
+      actualizarInterfazUsuarioLogueado();
+    } else {
+      showToast(data.error || "Error al iniciar sesión");
+    }
+  } catch (error) {
+    console.error("Error al conectar con el servidor:", error);
+    showToast("No se pudo conectar con el servidor");
+  }
+}
+
+function actualizarInterfazUsuarioLogueado(usuario = null) {
+  const user = usuario || JSON.parse(localStorage.getItem('usuarioSesion'));
+  if (user) {
+    const btnCuenta = document.querySelector('[data-view="cuenta"]');
+    if (btnCuenta) btnCuenta.textContent = user.nombre.split(' ')[0];
+  }
+}
+
+async function cargarPrestadores() {
+
+  const grid = document.getElementById('explorarGrid');
+
+  grid.innerHTML = `
+    <p style="text-align:center; padding:20px;">
+      Cargando vecinos...
+    </p>
+  `;
+
+  try {
+
+    const response = await fetch(`${API_URL}/prestadores`);
+
+    if (!response.ok) {
+      throw new Error("Error al obtener prestadores");
+    }
+
+    const datos = await response.json();
+
+    prestadores = datos.map(p => ({
+      id: p.id,
+      usuario_id: p.usuario_id,
+      nombre: p.nombre,
+      categoria: p.oficio,
+      sector: p.sector,
+      telefono: p.telefono,
+      email: p.email,
+      tarifa: p.tarifa,
+      horario: p.horario,
+      verificado: p.verificado,
+      desc: p.descripcion,
+      rating: Number(p.rating || 0),
+      total_resenas: Number(p.total_resenas || 0),
+      resenas: []
+    }));
+
+    console.log("Prestadores cargados desde MySQL:", prestadores);
+
+    renderExplorar();
+    renderFeatured();
+
+  } catch (error) {
+
+    console.error("Error al cargar prestadores:", error);
+
+    grid.innerHTML = `
+      <div class="empty-state">
+        <p>No se pudo conectar con el servidor.</p>
+      </div>
+    `;
+  }
 }
 
 /* ============ PEDIDOS / DASHBOARD ============ */
@@ -736,37 +897,262 @@ function estadoBadge(e){
   const labels = {pendiente:"Pendiente", aceptada:"Aceptada", completada:"Completada", cancelada:"Cancelada"};
   return `<span class="badge ${e}">${labels[e]}</span>`;
 }
-function renderPedidos(){
-  let list = solicitudes;
-  if(currentPedidoTab!=='todos') list = list.filter(s=>s.estado===currentPedidoTab);
-  const el = document.getElementById('pedidosList');
-  if(!list.length){
-    el.innerHTML = `<div class="empty-state">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 10h8M8 14h5"/></svg>
-      <p>No tienes pedidos en este estado todavía.</p></div>`;
+
+async function cargarSolicitudesCliente() {
+  const usuarioGuardado = localStorage.getItem('usuarioSesion');
+  if (!usuarioGuardado) return;
+
+  const usuario = JSON.parse(usuarioGuardado);
+
+  try {
+    const response = await fetch(`${API_URL}/solicitudes/cliente/${usuario.id}`);
+    if (response.ok) {
+      solicitudes = await response.json();
+    }
+  } catch (error) {
+    console.error("Error al obtener solicitudes:", error);
+  }
+}
+
+async function renderPedidos() {
+
+  // Obtener usuario actual
+  const usuarioGuardado = localStorage.getItem('usuarioSesion');
+
+  if (!usuarioGuardado) {
+    document.getElementById('pedidosList').innerHTML = `
+      <div class="empty-state">
+        <p>Debes iniciar sesión para ver tus pedidos.</p>
+      </div>
+    `;
     return;
   }
-  el.innerHTML = list.map(s=>`
-    <div class="pedido-card">
-      <div class="pedido-top">
-        <div>
-          <strong>${s.prestador}</strong>
-          <div style="font-size:.78rem;color:#8a7e6d;font-family:var(--font-mono);">${s.fecha||'Fecha por confirmar'}</div>
+
+  const usuario = JSON.parse(usuarioGuardado);
+
+  // ==========================================
+  // CARGAR SOLICITUDES SEGÚN EL TIPO DE USUARIO
+  // ==========================================
+
+  if (usuario.rol === 'prestador') {
+
+    // Obtener el perfil de prestador correspondiente
+    try {
+
+      const responsePrestador = await fetch(
+        `${API_URL}/prestadores`
+      );
+
+      if (!responsePrestador.ok) {
+        throw new Error("No se pudo obtener el perfil del prestador");
+      }
+
+      const prestadores = await responsePrestador.json();
+
+      const miPrestador = prestadores.find(
+        p => p.usuario_id === usuario.id
+      );
+
+      if (!miPrestador) {
+        console.error("No se encontró el perfil de prestador");
+        return;
+      }
+
+      // Cargar solicitudes recibidas
+      const responseSolicitudes = await fetch(
+        `${API_URL}/solicitudes/prestador/${miPrestador.id}`
+      );
+
+      if (!responseSolicitudes.ok) {
+        throw new Error("No se pudieron cargar las solicitudes");
+      }
+
+      solicitudes = await responseSolicitudes.json();
+
+    } catch (error) {
+
+      console.error(
+        "Error cargando solicitudes del prestador:",
+        error
+      );
+
+      document.getElementById('pedidosList').innerHTML = `
+        <div class="empty-state">
+          <p>No se pudieron cargar tus solicitudes.</p>
         </div>
-        <div>${estadoBadge(s.estado)} ${s.emergencia?'<span class="badge emergencia">Emergencia</span>':''}</div>
+      `;
+
+      return;
+    }
+
+  } else {
+
+    // ==========================================
+    // CLIENTE
+    // ==========================================
+
+    await cargarSolicitudesCliente();
+  }
+
+  // ==========================================
+  // FILTRO POR ESTADO
+  // ==========================================
+
+  let list = solicitudes;
+
+  if (currentPedidoTab !== 'todos') {
+    list = list.filter(
+      s => s.estado === currentPedidoTab
+    );
+  }
+
+  const el = document.getElementById('pedidosList');
+
+  if (!list.length) {
+
+    el.innerHTML = `
+      <div class="empty-state">
+        <svg viewBox="0 0 24 24"
+             fill="none"
+             stroke-width="2"
+             stroke-linecap="round">
+          <rect x="4" y="4" width="16" height="16" rx="2"/>
+          <path d="M8 10h8M8 14h5"/>
+        </svg>
+
+        <p>No tienes pedidos en este estado todavía.</p>
       </div>
-      <p>${s.descripcion}</p>
-      <div class="pedido-actions">
-        ${s.estado==='pendiente' ? `
-          <button class="btn btn-secondary" onclick="cambiarEstado(${s.id},'aceptada')">Aceptar (prestador)</button>
-          <button class="btn btn-secondary" onclick="cambiarEstado(${s.id},'cancelada')">Cancelar</button>` : ''}
-        ${s.estado==='aceptada' ? `
-          <button class="btn btn-primary" onclick="cambiarEstado(${s.id},'completada')">Marcar completada</button>` : ''}
-        ${s.estado==='completada' ? `
-          <button class="btn btn-ghost" onclick="openRating(${s.prestadorId})">Calificar servicio</button>` : ''}
+    `;
+
+    return;
+  }
+
+  // ==========================================
+  // MOSTRAR PEDIDOS
+  // ==========================================
+
+  el.innerHTML = list.map(s => {
+
+    // Si es prestador mostramos el cliente.
+    // Si es cliente mostramos el prestador.
+    const nombrePersona =
+      usuario.rol === 'prestador'
+        ? s.cliente
+        : s.prestador;
+
+    return `
+      <div class="pedido-card">
+
+        <div class="pedido-top">
+
+          <div>
+
+            <strong>${nombrePersona}</strong>
+
+            <div style="
+              font-size:.78rem;
+              color:#8a7e6d;
+              font-family:var(--font-mono);
+            ">
+              ${s.fecha || 'Fecha por confirmar'}
+            </div>
+
+          </div>
+
+          <div>
+            ${estadoBadge(s.estado)}
+
+            ${
+              s.emergencia
+                ? '<span class="badge emergencia">Emergencia</span>'
+                : ''
+            }
+
+          </div>
+
+        </div>
+
+        <p>${s.descripcion}</p>
+
+        <div class="pedido-actions">
+
+          ${
+            usuario.rol === 'prestador' &&
+            s.estado === 'pendiente'
+              ? `
+                <button
+                  class="btn btn-primary"
+                  onclick="cambiarEstadoServidor(${s.id}, 'aceptada')">
+                  Aceptar
+                </button>
+
+                <button
+                  class="btn btn-secondary"
+                  onclick="cambiarEstadoServidor(${s.id}, 'cancelada')">
+                  Rechazar
+                </button>
+              `
+              : ''
+          }
+
+          ${
+            usuario.rol === 'prestador' &&
+            s.estado === 'aceptada'
+              ? `
+                <button
+                  class="btn btn-primary"
+                  onclick="cambiarEstadoServidor(${s.id}, 'completada')">
+                  Marcar como completada
+                </button>
+              `
+              : ''
+          }
+
+          ${
+            usuario.rol === 'cliente' &&
+            s.estado === 'pendiente'
+              ? `
+                <button
+                  class="btn btn-secondary"
+                  onclick="cancelarSolicitudServidor(${s.id})">
+                  Cancelar
+                </button>
+              `
+              : ''
+          }
+
+          ${
+            usuario.rol === 'cliente' &&
+            s.estado === 'completada'
+              ? `
+                <button
+                  class="btn btn-ghost"
+                  onclick="openRating(${s.prestadorId}, ${s.id})">
+                  Calificar servicio
+                </button>
+              `
+              : ''
+          }
+
+        </div>
+
       </div>
-    </div>`).join('');
+    `;
+  }).join('');
 }
+
+async function cancelarSolicitudServidor(id) {
+  try {
+    const response = await fetch(`${API_URL}/solicitudes/${id}/cancelar`, { method: 'PUT' });
+    if (response.ok) {
+      showToast("Solicitud cancelada correctamente");
+      renderPedidos();
+    }
+  } catch (error) {
+    showToast("Error al cancelar la solicitud");
+  }
+}
+
 function cambiarEstado(id, estado){
   const s = solicitudes.find(x=>x.id===id);
   s.estado = estado;
@@ -774,42 +1160,192 @@ function cambiarEstado(id, estado){
   showToast("Solicitud actualizada a: "+estado);
 }
 
+async function cambiarEstadoServidor(id, estado) {
+
+  try {
+
+    const response = await fetch(
+      `${API_URL}/solicitudes/${id}/estado`,
+      {
+        method: 'PUT',
+
+        headers: {
+          'Content-Type': 'application/json'
+        },
+
+        body: JSON.stringify({
+          estado: estado
+        })
+      }
+    );
+
+    const data = await response.json();
+
+    if (response.ok) {
+
+      showToast(
+        `Solicitud actualizada a: ${estado}`
+      );
+
+      await renderPedidos();
+
+    } else {
+
+      showToast(
+        data.error || "No se pudo actualizar la solicitud"
+      );
+    }
+
+  } catch (error) {
+
+    console.error(
+      "Error actualizando solicitud:",
+      error
+    );
+
+    showToast(
+      "No se pudo conectar con el servidor"
+    );
+  }
+}
+
 /* ============ RATING MODAL (RF-11 / RF-12) ============ */
-function openRating(prestadorId){
+function openRating(prestadorId, solicitudId){
   pendingRatingProviderId = prestadorId;
-  const p = prestadores.find(x=>x.id===prestadorId);
+  pendingRatingSolicitudId = solicitudId;
+
+  const p = prestadores.find(x => x.id === prestadorId);
+
   document.getElementById('modalContent').innerHTML = `
     <div class="modal-head">
-      <div><h2 style="color:var(--paper);font-size:1.3rem;">Califica a ${p.nombre}</h2></div>
-      <button class="modal-close" onclick="closeModal()" aria-label="Cerrar">✕</button>
-    </div>
-    <div class="modal-body">
-      <p class="eyebrow" style="margin-bottom:8px;">Tu calificación</p>
-      <div class="rate-input" id="rateInput">
-        ${[1,2,3,4,5].map(n=>`<button type="button" data-val="${n}" onclick="setRating(${n})">★</button>`).join('')}
+      <div>
+        <h2 style="color:var(--paper);font-size:1.3rem;">
+          Califica a ${p.nombre}
+        </h2>
       </div>
+
+      <button class="modal-close" onclick="closeModal()" aria-label="Cerrar">
+        ✕
+      </button>
+    </div>
+
+    <div class="modal-body">
+
+      <p class="eyebrow" style="margin-bottom:8px;">
+        Tu calificación
+      </p>
+
+      <div class="rate-input" id="rateInput">
+        ${[1,2,3,4,5].map(n =>
+          `<button type="button" data-val="${n}" onclick="setRating(${n})">★</button>`
+        ).join('')}
+      </div>
+
       <form onsubmit="return submitRating(event)">
-        <div class="field"><label>Comentario</label><textarea rows="3" required placeholder="Cuéntale a otros vecinos cómo fue el servicio"></textarea></div>
-        <button class="btn btn-primary btn-block" type="submit">Publicar reseña</button>
+
+        <div class="field">
+          <label>Comentario</label>
+
+          <textarea
+            rows="3"
+            required
+            placeholder="Cuéntale a otros vecinos cómo fue el servicio"></textarea>
+        </div>
+
+        <button
+          class="btn btn-primary btn-block"
+          type="submit">
+          Publicar reseña
+        </button>
+
       </form>
+
     </div>`;
+
   document.getElementById('overlay').classList.add('open');
+
   window.currentRating = 5;
+
   setRating(5);
 }
+
 function setRating(n){
   window.currentRating = n;
   document.querySelectorAll('#rateInput button').forEach(b=>b.classList.toggle('filled', +b.dataset.val<=n));
 }
-function submitRating(e){
+
+async function submitRating(e){
   e.preventDefault();
+
   const comentario = e.target.querySelector('textarea').value;
-  const p = prestadores.find(x=>x.id===pendingRatingProviderId);
-  p.resenas.unshift({autor:"Tú", estrellas: window.currentRating, comentario});
-  closeModal();
-  showToast("¡Gracias por tu reseña! Reputación de "+p.nombre+" actualizada.");
-  renderFeatured();
-  renderExplorar();
+
+  const usuarioGuardado = localStorage.getItem('usuarioSesion');
+
+  if (!usuarioGuardado) {
+    showToast("Debes iniciar sesión para publicar una reseña");
+    return false;
+  }
+
+  const usuario = JSON.parse(usuarioGuardado);
+
+  try {
+
+    const response = await fetch(`${API_URL}/resenas`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({
+        solicitud_id: pendingRatingSolicitudId,
+        cliente_id: usuario.id,
+        prestador_id: pendingRatingProviderId,
+        estrellas: window.currentRating,
+        comentario: comentario
+      })
+    });
+
+    const data = await response.json();
+
+    if (!response.ok) {
+      showToast(data.error || "No se pudo publicar la reseña");
+      return false;
+    }
+
+    const p = prestadores.find(
+      x => x.id === pendingRatingProviderId
+    );
+
+    if (p) {
+      p.resenas = p.resenas || [];
+
+      p.resenas.unshift({
+        autor: usuario.nombre,
+        estrellas: window.currentRating,
+        comentario: comentario
+      });
+
+      // Actualizar el promedio y cantidad de reseñas
+      p.total_resenas = p.resenas.length;
+
+      p.rating =
+        p.resenas.reduce((total, r) => total + Number(r.estrellas), 0)
+        / p.resenas.length;
+    }
+
+    closeModal();
+
+    showToast("¡Gracias por tu reseña! Reputación de " + 
+      (p ? p.nombre : "prestador") + " actualizada.");
+
+    await cargarPrestadores();
+
+  } catch (error) {
+
+    console.error("Error al publicar reseña:", error);
+
+    showToast("No se pudo conectar con el servidor");
+  }
+
   return false;
 }
 
@@ -827,10 +1363,180 @@ function setRegRole(role){
   document.getElementById('camposPrestador').style.display = role==='prestador' ? 'block':'none';
 }
 function handleLogin(e){ e.preventDefault(); showToast("Sesión iniciada (demo)"); showView('inicio'); return false; }
-function handleRegistro(e){
+
+async function handleRegistro(e) {
   e.preventDefault();
-  showToast(currentRegRole==='prestador' ? "Cuenta de prestador creada — perfil pendiente de aprobación (RF-04)" : "Cuenta de cliente creada");
-  showView('inicio');
+
+  const form = e.target;
+  const inputs = form.querySelectorAll('input');
+
+  // ==========================================
+  // DATOS BÁSICOS DEL USUARIO
+  // ==========================================
+
+  const nombre = inputs[0].value;
+  const email = inputs[1].value;
+  const telefono = inputs[2].value;
+  const sector = inputs[3].value;
+  const password = inputs[4].value;
+
+  // ==========================================
+  // DATOS DEL PRESTADOR
+  // ==========================================
+
+  let categoria_id = null;
+  let descripcion = null;
+  let tarifa_estimada = null;
+  let horario = null;
+  let comprobante_url = null;
+
+  if (currentRegRole === 'prestador') {
+
+    // ------------------------------------------
+    // CATEGORÍA
+    // ------------------------------------------
+
+    const categoriaSelect = document.getElementById('regCategoria');
+
+    if (categoriaSelect) {
+      const categoriaNombre = categoriaSelect.value;
+
+      const categoriaEncontrada = CATEGORIAS.find(
+        categoria => categoria.nombre === categoriaNombre
+      );
+
+      if (categoriaEncontrada) {
+        categoria_id = categoriaEncontrada.id;
+      }
+    }
+
+    // ------------------------------------------
+    // CAMPOS DEL PRESTADOR
+    // ------------------------------------------
+
+    const camposPrestador = document.getElementById('camposPrestador');
+
+    if (camposPrestador) {
+
+      // Descripción
+      const textarea = camposPrestador.querySelector('textarea');
+
+      if (textarea) {
+        descripcion = textarea.value.trim();
+      }
+
+      // Inputs del prestador
+      const inputsPrestador =
+        camposPrestador.querySelectorAll('input');
+
+      // Tarifa
+      if (inputsPrestador[0]) {
+        tarifa_estimada = inputsPrestador[0].value;
+      }
+
+      // Horario
+      if (inputsPrestador[1]) {
+        horario = inputsPrestador[1].value.trim();
+      }
+
+      // Comprobante
+      // Por ahora no subiremos el archivo al servidor.
+      comprobante_url = null;
+    }
+
+    // ------------------------------------------
+    // VALIDACIONES
+    // ------------------------------------------
+
+    if (!categoria_id) {
+      showToast("Debes seleccionar una categoría");
+      return false;
+    }
+
+    if (!descripcion) {
+      showToast("Debes ingresar una descripción de tus servicios");
+      return false;
+    }
+
+    if (!tarifa_estimada) {
+      showToast("Debes ingresar una tarifa estimada");
+      return false;
+    }
+
+    if (!horario) {
+      showToast("Debes ingresar tu horario de disponibilidad");
+      return false;
+    }
+  }
+
+  // ==========================================
+  // ENVIAR AL BACKEND
+  // ==========================================
+
+  try {
+
+    const response = await fetch(`${API_URL}/registro`, {
+      method: 'POST',
+
+      headers: {
+        'Content-Type': 'application/json'
+      },
+
+      body: JSON.stringify({
+        nombre,
+        email,
+        telefono,
+        sector,
+        password,
+        rol: currentRegRole,
+
+        // Datos del prestador
+        categoria_id,
+        descripcion,
+        tarifa_estimada,
+        horario,
+        comprobante_url
+      })
+    });
+
+    const data = await response.json();
+
+    if (response.ok) {
+
+      showToast(
+        currentRegRole === 'prestador'
+          ? "Cuenta de prestador creada exitosamente"
+          : "Cuenta de cliente creada exitosamente"
+      );
+
+      localStorage.setItem(
+        'usuarioSesion',
+        JSON.stringify(data.usuario)
+      );
+
+      actualizarInterfazUsuarioLogueado(data.usuario);
+
+      showView('inicio');
+
+    } else {
+
+      showToast(
+        data.error || "Error al registrar cuenta"
+      );
+    }
+
+  } catch (error) {
+
+    console.error(
+      "Error en el registro:",
+      error
+    );
+
+    showToast(
+      "No se pudo conectar con el servidor"
+    );
+  }
+
   return false;
 }
 
@@ -846,10 +1552,30 @@ function showToast(msg){
 
 /* ============ INIT ============ */
 buildNav();
-renderDoors();
-renderFeatured();
-populateFiltroCategoria();
 showView('inicio');
+
+document.addEventListener('DOMContentLoaded', async () => {
+
+  const usuarioGuardado = localStorage.getItem('usuarioSesion');
+
+  if (usuarioGuardado) {
+
+    const usuario = JSON.parse(usuarioGuardado);
+
+    actualizarInterfazUsuarioLogueado(usuario);
+  }
+
+  // Cargar datos reales desde MySQL
+  await cargarCategorias();
+  await cargarPrestadores();
+
+});
+
+function cerrarSesion() {
+  localStorage.removeItem('usuarioSesion');
+  showToast("Sesión cerrada correctamente");
+  location.reload();
+}
 
 document.addEventListener('DOMContentLoaded', () => {
   const latJM = -12.0768;

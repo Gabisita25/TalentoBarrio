@@ -1,0 +1,9 @@
+Credenciales: Gasfitero: Marco Salazar: ms@gmail.com contraseña: 1234
+Electricista: Luis Cárdenas: luis@barrio.com contraseña: 1234
+Electricista: Diego Ramos dr@gmail.com contraseña: 1234
+Tutorías: Carla Mendoza cm@gmail.com contraseña: 1234
+Repostería: Valeria Torres vt@gmail.com contraseña 1234
+Cuidado de personas: Rosa Huamán: rh@gmail.com. contraseña 1234
+Belleza: Andrea Flores: af@gmail.com. contraseña: 1234
+
+cliente del servicio: Gabriela Linares. gl@gmail.com contraseña: 1234
